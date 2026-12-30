@@ -1,0 +1,14 @@
+txn_id,hour,day_of_week,amount_usd,merchant_category,payment_method,device_type,is_new_device,account_age_days,txns_last_24h,avg_amount_30d,failed_logins_24h,distance_from_home_km,is_international,country_mismatch,ip_risk_score,is_first_time_merchant
+T01,12,2,38,Restaurants,Card,Mobile,0,1100,1,44,0,5,0,0,12,0
+T02,12,2,80,Restaurants,Card,Mobile,0,1100,1,44,0,5,0,0,12,0
+T03,12,2,150,Restaurants,Card,Mobile,0,1100,1,44,0,5,0,0,12,0
+T04,12,2,250,Restaurants,Card,Mobile,0,1100,1,44,0,5,0,0,12,0
+T05,12,2,500,Restaurants,Card,Mobile,0,1100,1,44,0,5,0,0,12,0
+T06,12,2,1000,Restaurants,Card,Mobile,0,1100,1,44,0,5,0,0,12,0
+T07,15,0,850,Electronics,Card,Desktop,1,300,4,60,2,150,1,1,75,1
+T08,2,1,3000,Luxury,Bank Transfer,Tablet,1,4,4,60,2,150,1,1,99,1
+T09,22,2,250,Travel,Wallet Balance,Mobile,1,500,4,60,2,150,0,0,45,1
+T10,10,3,32,Utilities,Card,Desktop,0,700,4,60,0,3,0,0,3,1
+T11,23,4,175,Digital Goods,Bank Transfer,Tablet,0,300,4,60,0,3,0,0,40,0
+T12,0,5,90,Gaming,Wallet Balance,Mobile,0,110,4,60,0,3,0,0,60,0
+T13,17,6,55,Groceries,Card,Desktop,0,70,4,60,0,3,0,0,15,0

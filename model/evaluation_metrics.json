@@ -1,0 +1,131 @@
+{
+    "dataset": {
+        "rows_start": 20060,
+        "duplicates_removed": 60,
+        "category_labels_before": 32,
+        "category_labels_after": 8,
+        "impossible_removed": 14,
+        "rows_kept": 19986,
+        "missing_age": 614,
+        "missing_distance": 765,
+        "missing_ip_risk": 609,
+        "median_age": 538.0,
+        "median_distance": 21.1,
+        "median_ip_risk": 22.0,
+        "fraud_count": 331,
+        "fraud_rate": 0.0166,
+        "always_genuine_accuracy": 0.9834,
+        "fraud_rate_mismatch_1": 0.054,
+        "fraud_rate_mismatch_0": 0.015,
+        "top_fraud_category": "Luxury"
+    },
+    "baseline_models": {
+        "Logistic Regression": {
+            "Accuracy": 0.9844,
+            "Precision": 0.667,
+            "Recall": 0.12,
+            "PR_AUC": 0.277,
+            "ROC_AUC": 0.886
+        },
+        "Balanced Logistic Regression": {
+            "Accuracy": 0.8469,
+            "Precision": 0.081,
+            "Recall": 0.795,
+            "PR_AUC": 0.184,
+            "ROC_AUC": 0.888
+        },
+        "Oversampled Logistic Regression": {
+            "Accuracy": 0.8473,
+            "Precision": 0.08,
+            "Recall": 0.783,
+            "PR_AUC": 0.187,
+            "ROC_AUC": 0.887
+        },
+        "Random Forest": {
+            "Accuracy": 0.9456,
+            "Precision": 0.173,
+            "Recall": 0.602,
+            "PR_AUC": 0.461,
+            "ROC_AUC": 0.9
+        },
+        "Gradient Boosting": {
+            "Accuracy": 0.9876,
+            "Precision": 0.714,
+            "Recall": 0.422,
+            "PR_AUC": 0.433,
+            "ROC_AUC": 0.885
+        },
+        "Isolation Forest": {
+            "PR_AUC": 0.068,
+            "ROC_AUC": 0.786
+        },
+        "Tuned Random Forest": {
+            "Accuracy": 0.9618,
+            "Precision": 0.23,
+            "Recall": 0.554,
+            "PR_AUC": 0.494,
+            "ROC_AUC": 0.899
+        }
+    },
+    "training": {
+        "train_size": 14989,
+        "test_size": 4997,
+        "input_features": 17,
+        "transformed_features": 28
+    },
+    "cross_validation": {
+        "mean_scores": {
+            "LR balanced": 0.264,
+            "Random Forest": 0.454,
+            "Gradient Boosting": 0.435
+        },
+        "std_scores": {
+            "LR balanced": 0.058,
+            "Random Forest": 0.044,
+            "Gradient Boosting": 0.064
+        },
+        "best_cv_score": 0.502
+    },
+    "best_parameters": {
+        "max_depth": 14,
+        "min_samples_leaf": 20
+    },
+    "threshold_analysis": {
+        "default_threshold": 0.5,
+        "optimized_threshold": 0.28,
+        "default_results": {
+            "TN": 4760,
+            "FP": 154,
+            "FN": 37,
+            "TP": 46,
+            "precision": 0.23,
+            "recall": 0.554,
+            "cost": 8170
+        },
+        "optimized_results": {
+            "TN": 4417,
+            "FP": 497,
+            "FN": 22,
+            "TP": 61,
+            "precision": 0.109,
+            "recall": 0.735,
+            "cost": 6885
+        },
+        "cost_fn": 200,
+        "cost_fp": 5
+    },
+    "decision_summary": {
+        "APPROVE": {
+            "transactions": 4439,
+            "frauds": 22
+        },
+        "REVIEW": {
+            "transactions": 449,
+            "frauds": 16
+        },
+        "BLOCK": {
+            "transactions": 109,
+            "frauds": 45
+        }
+    }
+}

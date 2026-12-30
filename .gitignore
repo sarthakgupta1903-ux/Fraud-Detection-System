@@ -1,0 +1,11 @@
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.vscode/
+*.csv
+!sample_data/fraud_*.csv
+notebooks/
+requirements-training.txt
