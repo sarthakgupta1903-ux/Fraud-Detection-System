@@ -64,9 +64,13 @@ Include all 16 input columns. Account age, distance and IP risk may have blank v
 
 ## Reproduce and deploy
 
-The app needs app.py, src/, model/, sample_data/ and requirements.txt. To run the notebook, install requirements-training.txt in the same environment and place an authorized copy of transactions_project.csv under notebooks/. Run notebooks/fraud_detection_portfolio.ipynb from the repository root or notebooks directory. Back up model/ first. Execution replaces both the fitted pipeline and evaluation JSON. Restart Streamlit and rerun the tests after retraining. The full holdout check skips when the original file is absent.
+The application uses a pretrained Random Forest pipeline.
 
-For hosting, use app.py as the entry point, Python 3.13 and the runtime requirements. Start with a private test deployment. Verify permission to distribute the model, notebook and results before sharing publicly. Repeat the three demo checks on the hosted build.
+The original training dataset and assessment notebook are excluded from this public repository. The trained model, evaluation metrics and synthetic sample transactions are included for demonstration and testing.
+
+To run the application locally, follow the installation instructions in the "Try the demo" section.
+
+For deployment, use Python 3.13 with app.py as the entry point and requirements.txt for dependencies.
 
 ## Limitations
 
